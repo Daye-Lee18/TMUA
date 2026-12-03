@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 290" role="img" aria-labelledby="t d" font-family="Helvetica, Arial, sans-serif">
+  <title id="t">Venn diagram of not P or Q</title>
+  <desc id="d">Everything is shaded except the part of circle P that lies outside circle Q.</desc>
+  <rect x="0" y="0" width="480" height="290" fill="#ffffff"/>
+  <rect x="10" y="10" width="460" height="270" rx="6" fill="#cfe2f3"/>
+  <circle cx="185" cy="150" r="88" fill="#ffffff"/>
+  <circle cx="295" cy="150" r="88" fill="#cfe2f3"/>
+  <g fill="none" stroke="#34495e" stroke-width="2">
+    <rect x="10" y="10" width="460" height="270" rx="6"/>
+    <circle cx="185" cy="150" r="88"/>
+    <circle cx="295" cy="150" r="88"/>
+  </g>
+  <g fill="#22313f" text-anchor="middle">
+    <g font-size="21" font-style="italic" font-weight="bold">
+      <text x="112" y="76">P</text><text x="368" y="76">Q</text>
+    </g>
+    <g font-size="19" font-weight="bold">
+      <text x="240" y="147">1</text><text x="148" y="147" fill="#b03a2e">2</text>
+      <text x="334" y="147">3</text><text x="50" y="252">4</text>
+    </g>
+    <g font-size="13">
+      <text x="240" y="167">P and Q</text>
+      <text x="148" y="167" fill="#b03a2e">P, not Q</text>
+      <text x="334" y="167">Q, not P</text>
+      <text x="84" y="251">neither</text>
+    </g>
+  </g>
+</svg>
